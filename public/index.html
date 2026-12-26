@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0a12">
+<title>VOID BOT FIXER AI</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="icon" href="/icon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><img src="/icon.svg" alt=""><h1>VOID BOT FIXER <span>AI</span></h1></header>
+<main>
+  <section id="home" class="card">
+    <p id="ai"></p>
+    <label class="btn" for="file">ENVIAR ZIP</label>
+    <input id="file" type="file" accept=".zip,application/zip" hidden>
+    <textarea id="note" rows="3" placeholder="O que está quebrado? (opcional)"></textarea>
+    <label class="check"><input type="checkbox" id="install" checked> Instalar dependências para testar</label>
+    <label class="check"><input type="checkbox" id="execute"> Executar o código do bot no teste (só se você confia nele; a rede fica liberada)</label>
+  </section>
+  <section id="progress" class="card" hidden>
+    <h2>Análise do bot</h2>
+    <div class="orb"></div>
+    <progress id="bar" max="100" value="0"></progress>
+    <p id="step"></p>
+  </section>
+  <section id="result" hidden></section>
+  <section class="card"><h2>Histórico</h2><ul id="history"></ul></section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
